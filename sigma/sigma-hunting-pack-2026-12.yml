@@ -1,0 +1,26 @@
+title: GCP Service Account Key Creation or Owner Role Binding via gcloud
+id: 9c3f6e21-5b0d-4f33-9a4c-169254000002
+status: stable
+description: Detects creation of persistent GCP service account JSON keys or high-privilege IAM policy bindings via gcloud CLI.
+references:
+  - https://hermes-codex.vercel.app/forensics/
+author: Hermes Codex Threat Research
+date: 2026-12-26
+logsource:
+  category: process_creation
+  product: linux
+detection:
+  selection_bin:
+    Image|endswith: '/gcloud'
+  selection_act:
+    CommandLine|contains:
+      - 'iam service-accounts keys create'
+      - 'add-iam-policy-binding'
+      - 'roles/owner'
+      - 'roles/editor'
+      - 'roles/iam.serviceAccountTokenCreator'
+  condition: selection_bin and selection_act
+level: high
+tags:
+  - attack.persistence
+  - attack.t1098.001

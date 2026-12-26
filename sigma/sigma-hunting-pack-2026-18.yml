@@ -1,0 +1,24 @@
+title: Ransomware Precursor Volume Shadow Copy Deletion or Backup Termination
+id: 5e5b8a43-7d2f-4b55-9c6e-202600000002
+status: stable
+description: Detects vssadmin, wmic, or wbadmin commands deleting shadow copies and system backups prior to ransomware encryption.
+references:
+  - https://hermes-codex.vercel.app/playbooks/ransomware-investigation/
+author: Hermes Codex Threat Research
+date: 2026-12-26
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_vss:
+    CommandLine|contains:
+      - 'delete shadows'
+      - 'shadowcopy delete'
+      - 'delete catalog'
+      - 'recoveryenabled no'
+      - 'bootstatuspolicy ignoreallfailures'
+  condition: selection_vss
+level: critical
+tags:
+  - attack.impact
+  - attack.t1490

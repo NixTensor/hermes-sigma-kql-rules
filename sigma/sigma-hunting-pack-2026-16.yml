@@ -1,0 +1,27 @@
+title: Rapid Automated Multi-Tool Recon Burst Indicative of Agentic Offensive Framework (ARTEX)
+id: 6d4a7f32-6c1e-4a44-8b5d-202600000003
+status: stable
+description: Detects chained automated execution of system enumeration, credential search, and staging utilities within a single command shell consistent with ARTEX autonomous post-exploitation.
+references:
+  - https://hermes-codex.vercel.app/threat-intel/artex-agentic-offensive-framework/
+author: Hermes Codex Threat Research
+date: 2026-12-26
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    CommandLine|contains|all:
+      - 'whoami'
+      - 'ipconfig'
+      - 'netstat'
+  selection_alt:
+    CommandLine|contains|all:
+      - 'systeminfo'
+      - 'tasklist'
+      - 'net user'
+  condition: selection or selection_alt
+level: high
+tags:
+  - attack.discovery
+  - attack.t1082

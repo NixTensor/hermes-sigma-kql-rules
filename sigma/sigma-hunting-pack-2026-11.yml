@@ -1,0 +1,29 @@
+title: Cloud Instance Metadata Token Harvesting via CLI (GCP / AWS / Azure)
+id: 9c3f6e21-5b0d-4f33-9a4c-169254000001
+status: stable
+description: Detects curl, wget, or python querying cloud IMDS endpoints (169.254.169.254 or metadata.google.internal) to steal IAM / GCP service account tokens.
+references:
+  - https://hermes-codex.vercel.app/forensics/linux/linux-exfiltration-data-staging/
+author: Hermes Codex Threat Research
+date: 2026-12-26
+logsource:
+  category: process_creation
+  product: linux
+detection:
+  selection_tools:
+    Image|endswith:
+      - '/curl'
+      - '/wget'
+      - '/python'
+      - '/python3'
+  selection_imds:
+    CommandLine|contains:
+      - '169.254.169.254/computeMetadata/v1/'
+      - 'metadata.google.internal'
+      - '169.254.169.254/latest/meta-data/iam/'
+      - '169.254.169.254/metadata/identity/oauth2/token'
+  condition: selection_tools and selection_imds
+level: critical
+tags:
+  - attack.credential_access
+  - attack.t1552.005

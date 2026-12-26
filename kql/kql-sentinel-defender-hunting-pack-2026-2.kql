@@ -1,0 +1,7 @@
+// Detect IIS worker process spawning recon, findstr secret search, or certutil staging
+DeviceProcessEvents
+| where Timestamp > ago(14d)
+| where InitiatingProcessFileName =~ "w3wp.exe"
+| where FileName in~ ("whoami.exe", "hostname.exe", "findstr.exe", "certutil.exe", "cmd.exe", "powershell.exe", "nltest.exe", "net.exe", "net1.exe")
+| project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine, InitiatingProcessCommandLine
+| order by Timestamp desc

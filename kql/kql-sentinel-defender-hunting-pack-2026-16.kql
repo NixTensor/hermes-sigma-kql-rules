@@ -1,0 +1,8 @@
+// Defender XDR: Node/Python MCP runtimes making unexpected external network connections
+DeviceNetworkEvents
+| where Timestamp > ago(14d)
+| where InitiatingProcessCommandLine has_any ("mcp-server", "fastmcp", "@modelcontextprotocol", "langchain", "autogen")
+| where RemoteIPType == "Public"
+| where RemoteUrl !has_any ("openai.com", "anthropic.com", "googleapis.com", "azure.com", "github.com")
+| project Timestamp, DeviceName, InitiatingProcessFileName, InitiatingProcessCommandLine, RemoteIP, RemoteUrl, RemotePort
+| order by Timestamp desc

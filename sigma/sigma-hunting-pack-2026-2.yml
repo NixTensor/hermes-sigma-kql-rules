@@ -1,0 +1,37 @@
+title: IIS Worker Process Executing Recon or Redirecting Output to Windows Temp
+id: 7a1f4c92-3e8b-4d11-9c2a-142748000002
+status: stable
+description: Detects post-exploitation commands spawned by w3wp.exe including whoami, hostname, findstr secret harvesting, or cmd output redirection to C:\Windows\Temp\o_*.txt.
+references:
+  - https://hermes-codex.vercel.app/cve/2026/cve-2026-142748/
+author: Hermes Codex Threat Research
+date: 2026-12-26
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_parent:
+    ParentImage|endswith: '\w3wp.exe'
+  selection_recon:
+    Image|endswith:
+      - '\whoami.exe'
+      - '\hostname.exe'
+      - '\findstr.exe'
+      - '\certutil.exe'
+      - '\nltest.exe'
+      - '\net.exe'
+      - '\net1.exe'
+  selection_temp_redirect:
+    Image|endswith: '\cmd.exe'
+    CommandLine|contains:
+      - '\Windows\TEMP\o_'
+      - 'NEMESIIS'
+      - 'set /a '
+      - 'connectionString'
+      - 'machineKey'
+  condition: selection_parent and (selection_recon or selection_temp_redirect)
+level: critical
+tags:
+  - attack.execution
+  - attack.t1059.003
+  - cve.2026-142748

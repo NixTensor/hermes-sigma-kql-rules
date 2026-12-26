@@ -1,0 +1,7 @@
+// Sentinel AzureActivity: Defense evasion (log tampering) or Key Vault mass secret read
+AzureActivity
+| where TimeGenerated > ago(14d)
+| where OperationNameValue has_any ("Microsoft.Insights/diagnosticSettings/delete", "Microsoft.KeyVault/vaults/secrets/read")
+| summarize OpCount = count(), Targets = make_set(Resource, 10) by Caller, CallerIpAddress, OperationNameValue, bin(TimeGenerated, 1h)
+| where OperationNameValue has "delete" or OpCount > 15
+| order by TimeGenerated desc

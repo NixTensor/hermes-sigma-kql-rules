@@ -1,0 +1,8 @@
+// NemesIIS (CVE-2026-142748): Detect w3wp.exe spawning vbc.exe pairs within 60s
+DeviceProcessEvents
+| where Timestamp > ago(14d)
+| where InitiatingProcessFileName =~ "w3wp.exe"
+| where FileName =~ "vbc.exe"
+| summarize VbcCount = count(), SampleCmd = any(ProcessCommandLine) by DeviceName, bin(Timestamp, 1m)
+| where VbcCount >= 2
+| order by Timestamp desc

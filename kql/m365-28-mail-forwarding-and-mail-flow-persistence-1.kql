@@ -1,0 +1,10 @@
+CloudAppEvents
+| where TimeGenerated >= ago(30d)
+| where ActionType in ("Set-HostedOutboundSpamFilterPolicy", "New-HostedOutboundSpamFilterPolicy")
+| extend Raw = parse_json(RawEventData)
+| extend Parameters = Raw.Parameters
+| mv-expand Parameters
+| where Parameters.Name == "AutoForwardingMode" and Parameters.Value in ("On", "Enabled")
+| project TimeGenerated, AccountDisplayName, ActionType, PolicyName=tostring(Raw.ObjectId), 
+          ClientIP=tostring(Raw.ClientIP), Parameters
+| sort by TimeGenerated desc

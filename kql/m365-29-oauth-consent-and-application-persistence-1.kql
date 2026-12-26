@@ -1,0 +1,16 @@
+AuditLogs
+| where TimeGenerated >= ago(30d)
+| where OperationName in (
+    "Update application - Certificates and secrets management",
+    "Add service principal credentials",
+    "Add service principal",
+    "Add application"
+)
+| extend InitiatorUPN = tostring(InitiatedBy.user.userPrincipalName),
+         InitiatorIP = tostring(InitiatedBy.user.ipAddress),
+         InitiatorApp = tostring(InitiatedBy.app.displayName)
+| extend TargetAppName = tostring(TargetResources[0].displayName),
+         AppId = tostring(TargetResources[0].id)
+| extend KeyDetails = tostring(TargetResources[0].modifiedProperties)
+| project TimeGenerated, OperationName, InitiatorUPN, InitiatorApp, InitiatorIP, TargetAppName, AppId, KeyDetails
+| sort by TimeGenerated desc

@@ -1,0 +1,22 @@
+title: Suspicious Access to Veeam Backup SQL Database or PowerShell Credential Dump
+id: 5e5b8a43-7d2f-4b55-9c6e-202600000003
+status: stable
+description: Detects PowerShell or sqlcmd querying VeeamBackup dbo.Credentials table, commonly targeted before ransomware deployment.
+references:
+  - https://hermes-codex.vercel.app/forensics/veeam/
+author: Hermes Codex Threat Research
+date: 2026-12-26
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    CommandLine|contains:
+      - 'VeeamBackup'
+      - 'dbo.Credentials'
+      - 'Veeam.Backup.Common.ProtectedStorage'
+  condition: selection
+level: critical
+tags:
+  - attack.credential_access
+  - attack.t1555

@@ -1,0 +1,25 @@
+title: Web Server Probing for Exposed .env, Git, or Django Debug Secrets
+id: 9c3f6e21-5b0d-4f33-9a4c-169254000003
+status: stable
+description: Detects HTTP requests returning 200 OK or 400/500 debug pages exposing environment secrets, .git/config, or Django settings.
+references:
+  - https://hermes-codex.vercel.app/what-changed/
+author: Hermes Codex Threat Research
+date: 2026-12-26
+logsource:
+  category: webserver
+detection:
+  selection_path:
+    cs-uri-stem|contains:
+      - '/.env'
+      - '/.git/config'
+      - '/settings.py'
+      - '/service-account.json'
+      - '/gcp-key.json'
+  selection_status:
+    sc-status: 200
+  condition: selection_path and selection_status
+level: critical
+tags:
+  - attack.credential_access
+  - attack.t1552.001

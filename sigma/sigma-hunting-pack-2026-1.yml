@@ -1,0 +1,25 @@
+title: IIS Worker Process Spawning vbc.exe Dynamic Compilation Chain (NemesIIS CVE-2026-142748)
+id: 7a1f4c92-3e8b-4d11-9c2a-142748000001
+status: stable
+description: Detects w3wp.exe spawning vbc.exe (typically in pairs) during ASP.NET dynamic compilation exploitation consistent with CVE-2026-142748 (NemesIIS).
+references:
+  - https://hermes-codex.vercel.app/cve/2026/cve-2026-142748/
+author: Hermes Codex Threat Research
+date: 2026-12-26
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_parent:
+    ParentImage|endswith: '\w3wp.exe'
+  selection_child:
+    Image|endswith: '\vbc.exe'
+    CommandLine|contains:
+      - 'Temporary ASP.NET Files'
+      - 'WinSxS'
+  condition: selection_parent and selection_child
+level: high
+tags:
+  - attack.initial_access
+  - attack.t1190
+  - cve.2026-142748

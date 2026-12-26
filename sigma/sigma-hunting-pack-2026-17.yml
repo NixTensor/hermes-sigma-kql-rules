@@ -1,0 +1,26 @@
+title: Active Directory NTDS.dit Credential Dumping via ntdsutil or vssadmin
+id: 5e5b8a43-7d2f-4b55-9c6e-202600000001
+status: stable
+description: Detects creation of Volume Shadow Copies or ntdsutil IFM snapshots to exfiltrate the Active Directory NTDS.dit database.
+references:
+  - https://hermes-codex.vercel.app/playbooks/active-directory-credential-attacks/
+author: Hermes Codex Threat Research
+date: 2026-12-26
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_ntds:
+    Image|endswith: '\ntdsutil.exe'
+    CommandLine|contains:
+      - 'ac i ntds'
+      - 'activate instance ntds'
+      - 'create full'
+  selection_vss:
+    Image|endswith: '\vssadmin.exe'
+    CommandLine|contains: 'create shadow'
+  condition: selection_ntds or selection_vss
+level: critical
+tags:
+  - attack.credential_access
+  - attack.t1003.003

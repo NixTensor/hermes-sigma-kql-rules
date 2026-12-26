@@ -1,0 +1,24 @@
+title: SSH Authorized Keys Modification via Shell Redirection
+id: 8b2e5d10-4a9c-4e22-8f3b-052910000005
+status: stable
+description: Detects appending SSH public keys directly to authorized_keys via echo, tee, curl, or base64 decoding.
+references:
+  - https://hermes-codex.vercel.app/forensics/linux/linux-ssh-artifacts/
+author: Hermes Codex Threat Research
+date: 2026-12-26
+logsource:
+  category: process_creation
+  product: linux
+detection:
+  selection_key:
+    CommandLine|contains:
+      - 'ssh-rsa '
+      - 'ssh-ed25519 '
+      - 'ecdsa-sha2-'
+  selection_target:
+    CommandLine|contains: 'authorized_keys'
+  condition: selection_key and selection_target
+level: high
+tags:
+  - attack.persistence
+  - attack.t1098.004

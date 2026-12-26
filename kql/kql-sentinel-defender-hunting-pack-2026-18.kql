@@ -1,0 +1,7 @@
+// Defender XDR: Cloud exfiltration tool execution
+DeviceProcessEvents
+| where Timestamp > ago(14d)
+| where FileName in~ ("rclone.exe", "rclone", "azcopy.exe", "azcopy", "gsutil", "aws.exe")
+| where ProcessCommandLine has_any ("copy", "sync", "cp ", "upload", "mega", "s3://", "gs://")
+| project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine
+| order by Timestamp desc

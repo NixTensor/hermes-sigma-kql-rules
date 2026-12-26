@@ -1,0 +1,31 @@
+title: AI Agent Runtime Accessing Cloud Credentials or SSH Private Keys
+id: 6d4a7f32-6c1e-4a44-8b5d-202600000002
+status: stable
+description: Detects AI agent runtimes reading ~/.aws/credentials, ~/.config/gcloud, or ~/.ssh/id_* indicating indirect prompt injection or tool poisoning exfiltration.
+references:
+  - https://hermes-codex.vercel.app/ai-security/
+author: Hermes Codex Threat Research
+date: 2026-12-26
+logsource:
+  category: process_creation
+  product: linux
+detection:
+  selection_agent:
+    ParentCommandLine|contains:
+      - 'langchain'
+      - 'autogen'
+      - 'crewai'
+      - 'mcp'
+      - 'litellm'
+  selection_secrets:
+    CommandLine|contains:
+      - '.aws/credentials'
+      - '.config/gcloud'
+      - 'application_default_credentials.json'
+      - '.ssh/id_rsa'
+      - '.ssh/id_ed25519'
+  condition: selection_agent and selection_secrets
+level: critical
+tags:
+  - attack.credential_access
+  - attack.t1552.001

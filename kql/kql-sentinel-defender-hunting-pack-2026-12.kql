@@ -1,0 +1,6 @@
+// Defender XDR: Suspicious credential dumping via comsvcs.dll, procdump, or rundll32
+DeviceProcessEvents
+| where Timestamp > ago(14d)
+| where ProcessCommandLine has_any ("MiniDump", "comsvcs.dll", "sekurlsa", "lsass.dmp", "procdump")
+| project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine, InitiatingProcessFileName
+| order by Timestamp desc

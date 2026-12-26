@@ -1,0 +1,7 @@
+// Defender XDR: Rogue schtasks persistence
+DeviceProcessEvents
+| where Timestamp > ago(14d)
+| where FileName =~ "schtasks.exe" and ProcessCommandLine has "/create"
+| where ProcessCommandLine has_any ("powershell", "cmd.exe", "mshta", "wscript", @"\Temp\", @"\ProgramData\", "http")
+| project Timestamp, DeviceName, AccountName, ProcessCommandLine, InitiatingProcessFileName
+| order by Timestamp desc

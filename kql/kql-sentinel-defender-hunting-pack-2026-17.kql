@@ -1,0 +1,7 @@
+// Defender XDR: Outbound Stratum mining pool traffic often deployed after web RCE
+DeviceNetworkEvents
+| where Timestamp > ago(14d)
+| where RemotePort in (3333, 4444, 5555, 7777, 14433, 14444, 45700)
+   or RemoteUrl has_any ("minexmr", "nanopool", "supportxmr", "hashvault", "moneroocean", "f2pool")
+| project Timestamp, DeviceName, InitiatingProcessFileName, InitiatingProcessCommandLine, RemoteIP, RemotePort, RemoteUrl
+| order by Timestamp desc

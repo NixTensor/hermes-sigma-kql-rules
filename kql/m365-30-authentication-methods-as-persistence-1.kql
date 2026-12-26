@@ -1,0 +1,17 @@
+AuditLogs
+| where TimeGenerated >= ago(14d)
+| where Category == "UserManagement"
+| where OperationName in ("User registered security info", "Admin registered security info")
+| extend InitiatedByUser = tostring(InitiatedBy.user.userPrincipalName),
+         InitiatedByIP = tostring(InitiatedBy.user.ipAddress)
+| extend TargetUser = tostring(TargetResources[0].userPrincipalName)
+| extend ModifiedProps = TargetResources[0].modifiedProperties
+| mv-expand ModifiedProps
+| summarize 
+    RegisteredDetails = make_bag(pack(tostring(ModifiedProps.displayName), tostring(ModifiedProps.newValue)))
+    by TimeGenerated, OperationName, InitiatedByUser, TargetUser, InitiatedByIP
+| project TimeGenerated, OperationName, InitiatedByUser, TargetUser, InitiatedByIP, 
+          MethodType=tostring(RegisteredDetails.["Method Type"]),
+          PhoneNumber=tostring(RegisteredDetails.["Phone Number"]),
+          DeviceName=tostring(RegisteredDetails.["Device Name"])
+| sort by TimeGenerated desc

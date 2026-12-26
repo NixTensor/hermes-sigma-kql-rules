@@ -1,0 +1,7 @@
+// Defender XDR: Processes contacting 169.254.169.254 to harvest cloud IAM tokens
+DeviceNetworkEvents
+| where Timestamp > ago(14d)
+| where RemoteIP == "169.254.169.254"
+| where InitiatingProcessFileName in~ ("curl", "wget", "python", "python3", "node", "powershell.exe", "cmd.exe", "w3wp.exe")
+| project Timestamp, DeviceName, InitiatingProcessFileName, InitiatingProcessCommandLine, RemoteUrl
+| order by Timestamp desc

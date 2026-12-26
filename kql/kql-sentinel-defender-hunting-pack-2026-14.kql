@@ -1,0 +1,7 @@
+// Defender for Endpoint (Linux): Container escape and eBPF persistence hunting
+DeviceProcessEvents
+| where Timestamp > ago(14d)
+| where FileName in ("nsenter", "bpftool", "insmod", "modprobe")
+| where ProcessCommandLine has_any ("-t 1", "--target 1", "prog load", "prog attach", "/tmp/", "/dev/shm/")
+| project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine, InitiatingProcessFileName
+| order by Timestamp desc

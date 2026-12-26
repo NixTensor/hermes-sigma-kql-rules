@@ -1,0 +1,7 @@
+// Defender XDR: certutil used for ingress tool transfer or payload decoding
+DeviceProcessEvents
+| where Timestamp > ago(14d)
+| where FileName =~ "certutil.exe"
+| where ProcessCommandLine has_any ("-urlcache", "-split", "-decode", "http://", "https://")
+| project Timestamp, DeviceName, AccountName, ProcessCommandLine, InitiatingProcessFileName
+| order by Timestamp desc
