@@ -1,0 +1,40 @@
+// 1. Storm-0940 / ARTEX Machine-Speed Entra ID & Service Principal Tampering
+    let Lookback = 24h;
+    let BurstSignIns = SigninLogs
+    | where TimeGenerated > ago(Lookback)
+    | summarize
+        FailedCount = countif(ResultType in (50126, 50053, 53003) or ResultType != 0),
+        SuccessCount = countif(ResultType == 0),
+        UniqueUsers = dcount(UserPrincipalName),
+        FirstSeen = min(TimeGenerated),
+        LastSeen = max(TimeGenerated)
+      by IPAddress
+    | where FailedCount >= 15 and datetime_diff('minute', LastSeen, FirstSeen) <= 10;
+    AuditLogs
+    | where TimeGenerated > ago(Lookback)
+    | where OperationName has_any (
+        "Add service principal credentials",
+        "Update application – Certificates and secrets management",
+        "Update application",
+        "Add app role assignment",
+        "Consent to application"
+      )
+    | extend ActorIP = tostring(InitiatedBy.user.ipAddress), ActorUPN = tostring(InitiatedBy.user.userPrincipalName)
+    | join kind=inner (BurstSignIns) on $left.ActorIP == $right.IPAddress
+    | project TimeGenerated, OperationName, ActorUPN, ActorIP, FailedCount, SuccessCount, UniqueUsers, TargetResources;
+
+    // 2. ARTEX Structural API Probing (Swagger/OpenAPI -> Random 404 Probe < 2 min)
+    // Adapt table/columns to your WAF or IIS/AzureDiagnostics web logs
+    let SwaggerProbes = W3CIISLog
+    | where TimeGenerated > ago(2h)
+    | where csUriStem has_any ("/swagger", "/openapi", "/api-docs")
+    | project cIP, SwaggerTime = TimeGenerated;
+    SwaggerProbes
+    | join kind=inner (
+        W3CIISLog
+        | where TimeGenerated > ago(2h)
+        | where csUriStem matches regex @"^/[a-z]{3}-[a-z0-9]{6}$" or scStatus == "404"
+        | project cIP, ProbeTime = TimeGenerated, csUriStem, csUserAgent
+    ) on cIP
+    | where ProbeTime between (SwaggerTime .. (SwaggerTime + 2m))
+    | project cIP, SwaggerTime, ProbeTime, csUriStem, csUserAgent

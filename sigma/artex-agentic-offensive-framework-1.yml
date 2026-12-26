@@ -1,0 +1,36 @@
+title: ARTEX Agentic Framework Windows Staging, LLM Delimiters & Post-Exploitation Artifacts
+    id: 8787b21c-7e3a-4d11-9c5f-202612080001
+    status: experimental
+    description: Detects ARTEX host staging paths (artx_*, artx5v, artx*.ps1), LLM stdout delimiter markers (==EC2==, ==WEBCONFIG==), and co-deployed AdaptixC2/vshell/WISP tooling.
+    author: Hermes Codex Threat Intelligence
+    date: 2026/12/08
+    references:
+      - https://hermes-codex.vercel.app/threat-intel/artex-agentic-offensive-framework/
+    logsource:
+      category: process_creation
+      product: windows
+    detection:
+      selection_artex_paths:
+        CommandLine|contains:
+          - '\Windows\Temp\artx_'
+          - '\Users\Public\artx'
+          - '\ProgramData\artx5v\'
+      selection_llm_delimiters:
+        CommandLine|contains:
+          - 'echo ==EC2=='
+          - 'echo ==WEBCONFIG=='
+      selection_companion_c2:
+        CommandLine|contains:
+          - 'AdaptixC2'
+          - 'vshell'
+          - 'fscan'
+          - 'WISP'
+      condition: selection_artex_paths or selection_llm_delimiters or selection_companion_c2
+    falsepositives:
+      - Authorized red-team exercises using ARTEX or AdaptixC2
+    level: critical
+    tags:
+      - attack.execution
+      - attack.t1059.001
+      - attack.t1059.003
+      - attack.t1071.001
