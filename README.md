@@ -1,15 +1,14 @@
 # 🛡️ Hermes Codex — Free CISA KEV Sigma, KQL, YARA & DFIR Detection Rules (2026)
 
+[![Hermes CISA KEV 2026](https://hermes-codex.vercel.app/api/badge?metric=kev2026)](https://hermes-codex.vercel.app/cve/)
+[![Hermes SOC Rules](https://hermes-codex.vercel.app/api/badge?metric=rules)](https://hermes-codex.vercel.app/pricing/)
+[![Hermes KEV Gate](https://hermes-codex.vercel.app/api/badge?metric=gate)](https://hermes-codex.vercel.app/tools/ci-cd-kev-gate/)
 [![Updated Weekly](https://img.shields.io/badge/Updated-2026--12--28-0ea5e9?style=flat-square)](https://hermes-codex.vercel.app/what-changed/)
-[![CVE Dossiers](https://img.shields.io/badge/Hermes%20CVE%20Dossiers-1056%20Bilingual-f59e0b?style=flat-square)](https://hermes-codex.vercel.app/cve/2026/)
-[![CISA KEV Tracked](https://img.shields.io/badge/CISA%20KEV%20Tracked-273-ef4444?style=flat-square)](https://hermes-codex.vercel.app/software-intelligence/)
-[![Rules Sample](https://img.shields.io/badge/Free%20Public%20Rules-120%20Files-10b981?style=flat-square)](#included-detection-rules)
-[![Full Bundle](https://img.shields.io/badge/Full%20SOC%20Bundle-2061%20Files-6366f1?style=flat-square)](https://hermes-codex.vercel.app/pricing/)
 [![License](https://img.shields.io/badge/License-Apache--2.0-slate?style=flat-square)](./LICENSE)
 
 **120 curated, production-ready Sigma, KQL (Microsoft Sentinel / Defender XDR), YARA, and Linux/Cloud DFIR rules** covering actively exploited **2026 CISA KEV** campaigns — including **Cisco ASA/FTD (`CVE-2026-131524`, CVSS 10.0)**, **SAP NetWeaver SAML (`CVE-2026-120017`, CVSS 10.0)**, **Fortinet FortiWeb (`CVE-2026-142383`)**, **Veeam VSPC RCE Chain (`CVE-2026-58073` / `CVE-2026-58072`)**, **F5 BIG-IP (`CVE-2026-41225`)**, **SharePoint Ransomware RCE (`CVE-2026-45659`)**, **IBM Langflow AI RCE (`CVE-2026-9198`)**, **Cisco FMC (`CVE-2026-20131`)**, **NemesIIS (`CVE-2026-142748`)**, and **ARTEX Agentic Offensive Framework**.
 
-Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1056 bilingual CVE dossiers**, **356 tracked software products**, **273 CISA KEV entries**, **1513 detection rules** + **547 DFIR scripts**).
+Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1059 bilingual CVE dossiers**, **356 tracked software products**, **273 CISA KEV entries**, **2355 detection rules** + **554 DFIR scripts**).
 
 ---
 
@@ -17,11 +16,11 @@ Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.
 
 | Folder | Free Public Repository | Full Hermes SOC & DFIR Bundle |
 | --- | :---: | :---: |
-| [`sigma/`](./sigma) | **40 rules** | **772 Sigma rules** |
-| [`kql/`](./kql) | **30 queries** | **495 KQL queries** |
+| [`sigma/`](./sigma) | **40 rules** | **1193 Sigma rules** |
+| [`kql/`](./kql) | **30 queries** | **916 KQL queries** |
 | [`yara/`](./yara) | **25 rules** | **246 YARA rules** |
-| [`dfir-scripts/`](./dfir-scripts) | **25 scripts** | **547 DFIR triage scripts** |
-| **Total** | **120 curated files (Free)** | **[2061 files — Instant ZIP Download (39 €)](https://hermes-codex.vercel.app/pricing/)** |
+| [`dfir-scripts/`](./dfir-scripts) | **25 scripts** | **554 DFIR triage scripts** |
+| **Total** | **120 curated files (Free)** | **[2910 files — Instant ZIP Download (39 €)](https://hermes-codex.vercel.app/pricing/)** |
 
 ---
 
@@ -181,9 +180,9 @@ yara -r yara/ /path/to/mounted/forensic-image/
 
 ---
 
-## 🚀 Want All 2061 Rules (1513 Detections + 547 DFIR Scripts) or Automated Daily Stack Alerts?
+## 🚀 Want All 2910 Rules (2355 Detections + 554 DFIR Scripts) or Automated Daily Stack Alerts?
 
-- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/)** — instant ZIP download with **1513 detection rules** (772 Sigma, 495 KQL, 246 YARA) + **547 post-mortem DFIR scripts**, ready for Git/SIEM.
+- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/)** — instant ZIP download with **2355 detection rules** (1193 Sigma, 916 KQL, 246 YARA) + **554 post-mortem DFIR scripts**, ready for Git/SIEM.
 - **🔔 [Stack Watch Pro (29 €/mo or 249 €/yr)](https://hermes-codex.vercel.app/pricing/)** — automated daily **Slack / Microsoft Teams / Discord / Webhook** alerts strictly filtered to your stack (up to 50 products) + authenticated JSON & STIX 2.1 API key.
 - **🤖 [AI & MCP Security Hardening Kit (49 € one-time)](https://hermes-codex.vercel.app/pricing/)** — 69 curated files (55 AI/MCP security studies, 8 Agentic Attack Patterns, HASS v1.0 & EU AI Act Art. 15 specs).
 
