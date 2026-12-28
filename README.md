@@ -8,7 +8,7 @@
 
 **120 curated, production-ready Sigma, KQL (Microsoft Sentinel / Defender XDR), YARA, and Linux/Cloud DFIR rules** covering actively exploited **2026 CISA KEV** campaigns — including **Cisco ASA/FTD (`CVE-2026-131524`, CVSS 10.0)**, **SAP NetWeaver SAML (`CVE-2026-120017`, CVSS 10.0)**, **Fortinet FortiWeb (`CVE-2026-142383`)**, **Veeam VSPC RCE Chain (`CVE-2026-58073` / `CVE-2026-58072`)**, **F5 BIG-IP (`CVE-2026-41225`)**, **SharePoint Ransomware RCE (`CVE-2026-45659`)**, **IBM Langflow AI RCE (`CVE-2026-9198`)**, **Cisco FMC (`CVE-2026-20131`)**, **NemesIIS (`CVE-2026-142748`)**, and **ARTEX Agentic Offensive Framework**.
 
-Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1059 bilingual CVE dossiers**, **356 tracked software products**, **273 CISA KEV entries**, **2355 detection rules** + **554 DFIR scripts**).
+Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1059 bilingual CVE dossiers**, **356 tracked software products**, **273 CISA KEV entries**, **3015 detection rules** + **554 DFIR scripts**).
 
 ---
 
@@ -16,11 +16,11 @@ Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.
 
 | Folder | Free Public Repository | Full Hermes SOC & DFIR Bundle |
 | --- | :---: | :---: |
-| [`sigma/`](./sigma) | **40 rules** | **1193 Sigma rules** |
-| [`kql/`](./kql) | **30 queries** | **916 KQL queries** |
+| [`sigma/`](./sigma) | **40 rules** | **1523 Sigma rules** |
+| [`kql/`](./kql) | **30 queries** | **1246 KQL queries** |
 | [`yara/`](./yara) | **25 rules** | **246 YARA rules** |
 | [`dfir-scripts/`](./dfir-scripts) | **25 scripts** | **554 DFIR triage scripts** |
-| **Total** | **120 curated files (Free)** | **[2910 files — Instant ZIP Download (39 €)](https://hermes-codex.vercel.app/pricing/)** |
+| **Total** | **120 curated files (Free)** | **[3570 files — Instant ZIP Download (39 €)](https://hermes-codex.vercel.app/pricing/)** |
 
 ---
 
@@ -70,13 +70,13 @@ Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.
 | `SIGMA` | [`cve-2026-0342-1.yml`](./sigma/cve-2026-0342-1.yml) | Potential Palo Alto PAN-OS SAML Signature Bypass & Crash Loop (CVE-2026- | [CVE-2026-0342](https://hermes-codex.vercel.app/cve/2026/cve-2026-0342/) |
 | `SIGMA` | [`cve-2026-0770-2.yml`](./sigma/cve-2026-0770-2.yml) | Insecure Code Execution by Langflow Python Process | [CVE-2026-0770](https://hermes-codex.vercel.app/cve/2026/cve-2026-0770/) |
 | `SIGMA` | [`cve-2026-100109-1.yml`](./sigma/cve-2026-100109-1.yml) | Security For WooCommerce Unauthenticated Admin Creation Attempt | [CVE-2026-100109](https://hermes-codex.vercel.app/cve/2026/cve-2026-100109/) |
+| `SIGMA` | [`cve-2026-100397-1.yml`](./sigma/cve-2026-100397-1.yml) | CVE-2026-100397 — PIP rucio Authentication Bypass Probe | [CVE-2026-100397](https://hermes-codex.vercel.app/cve/2026/cve-2026-100397/) |
+| `SIGMA` | [`cve-2026-100570-1.yml`](./sigma/cve-2026-100570-1.yml) | CVE-2026-100570 — NPM openclaw High-Impact Vulnerability Probe | [CVE-2026-100570](https://hermes-codex.vercel.app/cve/2026/cve-2026-100570/) |
+| `SIGMA` | [`cve-2026-100579-1.yml`](./sigma/cve-2026-100579-1.yml) | CVE-2026-100579 — NPM openclaw Authentication Bypass Probe | [CVE-2026-100579](https://hermes-codex.vercel.app/cve/2026/cve-2026-100579/) |
+| `SIGMA` | [`cve-2026-100580-1.yml`](./sigma/cve-2026-100580-1.yml) | CVE-2026-100580 — NPM openclaw OS Command Injection Exploitation Attempt | [CVE-2026-100580](https://hermes-codex.vercel.app/cve/2026/cve-2026-100580/) |
+| `SIGMA` | [`cve-2026-100597-1.yml`](./sigma/cve-2026-100597-1.yml) | CVE-2026-100597 — NPM openclaw OS Command Injection Exploitation Attempt | [CVE-2026-100597](https://hermes-codex.vercel.app/cve/2026/cve-2026-100597/) |
 | `SIGMA` | [`cve-2026-100868-1.yml`](./sigma/cve-2026-100868-1.yml) | Unexpected Inbound WebSocket Connection to Penpot MCP Bridge | [CVE-2026-100868](https://hermes-codex.vercel.app/cve/2026/cve-2026-100868/) |
 | `SIGMA` | [`cve-2026-101148-1.yml`](./sigma/cve-2026-101148-1.yml) | BackupSheep WordPress Plugin Unauthenticated Backup or File Deletion (CV | [CVE-2026-101148](https://hermes-codex.vercel.app/cve/2026/cve-2026-101148/) |
-| `SIGMA` | [`cve-2026-101861-1.yml`](./sigma/cve-2026-101861-1.yml) | Langflow Suspicious Child Process Spawn via Python eval | [CVE-2026-101861](https://hermes-codex.vercel.app/cve/2026/cve-2026-101861/) |
-| `SIGMA` | [`cve-2026-102489-1.yml`](./sigma/cve-2026-102489-1.yml) | Zammad Inbound Webhook Deserialization and Session Fixation | [CVE-2026-102489](https://hermes-codex.vercel.app/cve/2026/cve-2026-102489/) |
-| `SIGMA` | [`cve-2026-102490-2.yml`](./sigma/cve-2026-102490-2.yml) | Zammad Backup Script Sudoers Privilege Escalation | [CVE-2026-102490](https://hermes-codex.vercel.app/cve/2026/cve-2026-102490/) |
-| `SIGMA` | [`cve-2026-102697-1.yml`](./sigma/cve-2026-102697-1.yml) | Ollama Agent Bash Tool Approval Bypass Command Chaining (CVE-2026-102697 | [CVE-2026-102697](https://hermes-codex.vercel.app/cve/2026/cve-2026-102697/) |
-| `SIGMA` | [`cve-2026-102764-1.yml`](./sigma/cve-2026-102764-1.yml) | BeyondTrust Remote Support Zero-Day Post-Exploitation & ARMORY CASTLE Ac | [CVE-2026-102764](https://hermes-codex.vercel.app/cve/2026/cve-2026-102764/) |
 | `KQL` | [`cve-2026-131524-2.kql`](./kql/cve-2026-131524-2.kql) | Hunt Cisco ASA/FTD unexpected crashes, WebVPN anomalies & rogue admin cr | [CVE-2026-131524](https://hermes-codex.vercel.app/cve/2026/cve-2026-131524/) |
 | `KQL` | [`cve-2026-120017-2.kql`](./kql/cve-2026-120017-2.kql) | cve-2026-120017-2.kql | [CVE-2026-120017](https://hermes-codex.vercel.app/cve/2026/cve-2026-120017/) |
 | `KQL` | [`cve-2026-142383-2.kql`](./kql/cve-2026-142383-2.kql) | Hunt Fortinet FortiWeb CVE-2026-142383 traversal requests, rogue admin a | [CVE-2026-142383](https://hermes-codex.vercel.app/cve/2026/cve-2026-142383/) |
@@ -180,9 +180,9 @@ yara -r yara/ /path/to/mounted/forensic-image/
 
 ---
 
-## 🚀 Want All 2910 Rules (2355 Detections + 554 DFIR Scripts) or Automated Daily Stack Alerts?
+## 🚀 Want All 3570 Rules (3015 Detections + 554 DFIR Scripts) or Automated Daily Stack Alerts?
 
-- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/)** — instant ZIP download with **2355 detection rules** (1193 Sigma, 916 KQL, 246 YARA) + **554 post-mortem DFIR scripts**, ready for Git/SIEM.
+- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/)** — instant ZIP download with **3015 detection rules** (1523 Sigma, 1246 KQL, 246 YARA) + **554 post-mortem DFIR scripts**, ready for Git/SIEM.
 - **🔔 [Stack Watch Pro (29 €/mo or 249 €/yr)](https://hermes-codex.vercel.app/pricing/)** — automated daily **Slack / Microsoft Teams / Discord / Webhook** alerts strictly filtered to your stack (up to 50 products) + authenticated JSON & STIX 2.1 API key.
 - **🤖 [AI & MCP Security Hardening Kit (49 € one-time)](https://hermes-codex.vercel.app/pricing/)** — 69 curated files (55 AI/MCP security studies, 8 Agentic Attack Patterns, HASS v1.0 & EU AI Act Art. 15 specs).
 
