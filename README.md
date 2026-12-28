@@ -1,15 +1,15 @@
 # 🛡️ Hermes Codex — Free CISA KEV Sigma, KQL, YARA & DFIR Detection Rules (2026)
 
-[![Updated Weekly](https://img.shields.io/badge/Updated-2026--12--27-0ea5e9?style=flat-square)](https://hermes-codex.vercel.app/what-changed/)
-[![CVE Dossiers](https://img.shields.io/badge/Hermes%20CVE%20Dossiers-1051%20Bilingual-f59e0b?style=flat-square)](https://hermes-codex.vercel.app/cve/2026/)
-[![CISA KEV Tracked](https://img.shields.io/badge/2026%20CISA%20KEV-100%25%20(383%2F383)-ef4444?style=flat-square)](https://hermes-codex.vercel.app/software-intelligence/)
-[![Rules Sample](https://img.shields.io/badge/Free%20Public%20Rules-150%20Files-10b981?style=flat-square)](#included-detection-rules)
-[![Full Bundle](https://img.shields.io/badge/Full%20SOC%20Bundle-2053%20Files-6366f1?style=flat-square)](https://hermes-codex.vercel.app/pricing/)
+[![Updated Weekly](https://img.shields.io/badge/Updated-2026--12--28-0ea5e9?style=flat-square)](https://hermes-codex.vercel.app/what-changed/)
+[![CVE Dossiers](https://img.shields.io/badge/Hermes%20CVE%20Dossiers-1056%20Bilingual-f59e0b?style=flat-square)](https://hermes-codex.vercel.app/cve/2026/)
+[![CISA KEV Tracked](https://img.shields.io/badge/CISA%20KEV%20Tracked-273-ef4444?style=flat-square)](https://hermes-codex.vercel.app/software-intelligence/)
+[![Rules Sample](https://img.shields.io/badge/Free%20Public%20Rules-120%20Files-10b981?style=flat-square)](#included-detection-rules)
+[![Full Bundle](https://img.shields.io/badge/Full%20SOC%20Bundle-2061%20Files-6366f1?style=flat-square)](https://hermes-codex.vercel.app/pricing/)
 [![License](https://img.shields.io/badge/License-Apache--2.0-slate?style=flat-square)](./LICENSE)
 
-**150 curated, production-ready Sigma, KQL (Microsoft Sentinel / Defender XDR), YARA, and Linux/Cloud DFIR rules** covering actively exploited **2026 CISA KEV** campaigns — including **Cisco ASA/FTD (`CVE-2026-131524`, CVSS 10.0)**, **SAP NetWeaver SAML (`CVE-2026-120017`, CVSS 10.0)**, **Fortinet FortiWeb (`CVE-2026-142383`)**, **Veeam VSPC RCE Chain (`CVE-2026-58073` / `CVE-2026-58072`)**, **F5 BIG-IP (`CVE-2026-41225`)**, **SharePoint Ransomware RCE (`CVE-2026-45659`)**, **IBM Langflow AI RCE (`CVE-2026-9198`)**, **Cisco FMC (`CVE-2026-20131`)**, **NemesIIS (`CVE-2026-142748`)**, and **ARTEX Agentic Offensive Framework**.
+**120 curated, production-ready Sigma, KQL (Microsoft Sentinel / Defender XDR), YARA, and Linux/Cloud DFIR rules** covering actively exploited **2026 CISA KEV** campaigns — including **Cisco ASA/FTD (`CVE-2026-131524`, CVSS 10.0)**, **SAP NetWeaver SAML (`CVE-2026-120017`, CVSS 10.0)**, **Fortinet FortiWeb (`CVE-2026-142383`)**, **Veeam VSPC RCE Chain (`CVE-2026-58073` / `CVE-2026-58072`)**, **F5 BIG-IP (`CVE-2026-41225`)**, **SharePoint Ransomware RCE (`CVE-2026-45659`)**, **IBM Langflow AI RCE (`CVE-2026-9198`)**, **Cisco FMC (`CVE-2026-20131`)**, **NemesIIS (`CVE-2026-142748`)**, and **ARTEX Agentic Offensive Framework**.
 
-Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1,051 bilingual CVE dossiers**, **100% of all 383 2026 CISA KEVs**, **351 tracked products**, **1,508 detection rules** + **544 DFIR scripts**).
+Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1056 bilingual CVE dossiers**, **356 tracked software products**, **273 CISA KEV entries**, **1513 detection rules** + **547 DFIR scripts**).
 
 ---
 
@@ -17,19 +17,11 @@ Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.
 
 | Folder | Free Public Repository | Full Hermes SOC & DFIR Bundle |
 | --- | :---: | :---: |
-| [`sigma/`](./sigma) | **50 rules** | **769 Sigma rules** |
-| [`kql/`](./kql) | **38 queries** | **493 KQL queries** |
-| [`yara/`](./yara) | **31 rules** | **246 YARA rules** |
-| [`dfir-scripts/`](./dfir-scripts) | **31 scripts** | **544 DFIR triage scripts** |
-| **Total** | **150 curated files (Free)** | **[2053 files — Instant ZIP Download (39 €)](https://hermes-codex.vercel.app/pricing/)** |
-
----
-
-## 🛠️ Free Zero-Upload Browser Tools & 2026 Annual Report (Hermes Codex)
-- **[State of Exploited Vulnerabilities & AI Threats 2026 (Annual CISA KEV Report)](https://hermes-codex.vercel.app/threat-intel/state-of-vulnerabilities-2026/)** — 100% of all 383 2026 CISA KEVs analyzed (+235% Q4 surge)
-- **[Free Online Sigma → KQL / Splunk SPL / Elastic Converter](https://hermes-codex.vercel.app/tools/sigma-to-siem-converter/)** — Translate any Sigma YAML rule 100% in-browser
-- **[CVSS v3.1 + CISA KEV + EPSS → NIS 2 SLA Calculator](https://hermes-codex.vercel.app/tools/cvss-epss-nis2-calculator/)** — Official FIRST v3.1 calculator + live KEV check
-- **[CISA KEV Live Explorer (1,867+ Official CVEs)](https://hermes-codex.vercel.app/tools/cisa-kev-explorer/)** — Filter by vendor, ransomware flag & export CSV/Markdown
+| [`sigma/`](./sigma) | **40 rules** | **772 Sigma rules** |
+| [`kql/`](./kql) | **30 queries** | **495 KQL queries** |
+| [`yara/`](./yara) | **25 rules** | **246 YARA rules** |
+| [`dfir-scripts/`](./dfir-scripts) | **25 scripts** | **547 DFIR triage scripts** |
+| **Total** | **120 curated files (Free)** | **[2061 files — Instant ZIP Download (39 €)](https://hermes-codex.vercel.app/pricing/)** |
 
 ---
 
@@ -42,40 +34,10 @@ Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.
 
 ---
 
-## 📋 Included Detection Rules (150 Files)
+## 📋 Included Detection Rules (120 Files)
 
 | Type | File | Description | Full Technical Dossier & IOCs |
 | --- | --- | --- | --- |
-| `SIGMA` | [`cve-2026-1731-1.yml`](./sigma/cve-2026-1731-1.yml) | BeyondTrust RS/PRA Pre-Auth OS Command Injection (Ransomware) | [CVE-2026-1731](https://hermes-codex.vercel.app/cve/2026/cve-2026-1731/) |
-| `KQL` | [`cve-2026-1731-1.kql`](./kql/cve-2026-1731-1.kql) | BeyondTrust RS/PRA Pre-Auth OS Command Injection (Ransomware) | [CVE-2026-1731](https://hermes-codex.vercel.app/cve/2026/cve-2026-1731/) |
-| `YARA` | [`cve-2026-1731-1.yar`](./yara/cve-2026-1731-1.yar) | BeyondTrust RS/PRA Pre-Auth OS Command Injection (Ransomware) | [CVE-2026-1731](https://hermes-codex.vercel.app/cve/2026/cve-2026-1731/) |
-| `DFIR` | [`cve-2026-1731-1.sh`](./dfir-scripts/cve-2026-1731-1.sh) | BeyondTrust RS/PRA Pre-Auth OS Command Injection (Ransomware) | [CVE-2026-1731](https://hermes-codex.vercel.app/cve/2026/cve-2026-1731/) |
-| `SIGMA` | [`cve-2026-15409-1.yml`](./sigma/cve-2026-15409-1.yml) | SonicWall SMA1000 Pre-Auth SSRF (Ransomware) | [CVE-2026-15409](https://hermes-codex.vercel.app/cve/2026/cve-2026-15409/) |
-| `KQL` | [`cve-2026-15409-1.kql`](./kql/cve-2026-15409-1.kql) | SonicWall SMA1000 Pre-Auth SSRF (Ransomware) | [CVE-2026-15409](https://hermes-codex.vercel.app/cve/2026/cve-2026-15409/) |
-| `YARA` | [`cve-2026-15409-1.yar`](./yara/cve-2026-15409-1.yar) | SonicWall SMA1000 Pre-Auth SSRF (Ransomware) | [CVE-2026-15409](https://hermes-codex.vercel.app/cve/2026/cve-2026-15409/) |
-| `DFIR` | [`cve-2026-15409-1.sh`](./dfir-scripts/cve-2026-15409-1.sh) | SonicWall SMA1000 Pre-Auth SSRF (Ransomware) | [CVE-2026-15409](https://hermes-codex.vercel.app/cve/2026/cve-2026-15409/) |
-| `SIGMA` | [`cve-2026-15410-1.yml`](./sigma/cve-2026-15410-1.yml) | SonicWall SMA1000 Code Injection RCE (Ransomware) | [CVE-2026-15410](https://hermes-codex.vercel.app/cve/2026/cve-2026-15410/) |
-| `KQL` | [`cve-2026-15410-1.kql`](./kql/cve-2026-15410-1.kql) | SonicWall SMA1000 Code Injection RCE (Ransomware) | [CVE-2026-15410](https://hermes-codex.vercel.app/cve/2026/cve-2026-15410/) |
-| `YARA` | [`cve-2026-15410-1.yar`](./yara/cve-2026-15410-1.yar) | SonicWall SMA1000 Code Injection RCE (Ransomware) | [CVE-2026-15410](https://hermes-codex.vercel.app/cve/2026/cve-2026-15410/) |
-| `DFIR` | [`cve-2026-15410-1.sh`](./dfir-scripts/cve-2026-15410-1.sh) | SonicWall SMA1000 Code Injection RCE (Ransomware) | [CVE-2026-15410](https://hermes-codex.vercel.app/cve/2026/cve-2026-15410/) |
-| `SIGMA` | [`cve-2026-50751-1.yml`](./sigma/cve-2026-50751-1.yml) | Check Point Security Gateway IKEv1 Auth Bypass (Ransomware) | [CVE-2026-50751](https://hermes-codex.vercel.app/cve/2026/cve-2026-50751/) |
-| `KQL` | [`cve-2026-50751-1.kql`](./kql/cve-2026-50751-1.kql) | Check Point Security Gateway IKEv1 Auth Bypass (Ransomware) | [CVE-2026-50751](https://hermes-codex.vercel.app/cve/2026/cve-2026-50751/) |
-| `YARA` | [`cve-2026-50751-1.yar`](./yara/cve-2026-50751-1.yar) | Check Point Security Gateway IKEv1 Auth Bypass (Ransomware) | [CVE-2026-50751](https://hermes-codex.vercel.app/cve/2026/cve-2026-50751/) |
-| `DFIR` | [`cve-2026-50751-1.sh`](./dfir-scripts/cve-2026-50751-1.sh) | Check Point Security Gateway IKEv1 Auth Bypass (Ransomware) | [CVE-2026-50751](https://hermes-codex.vercel.app/cve/2026/cve-2026-50751/) |
-| `SIGMA` | [`cve-2026-20316-1.yml`](./sigma/cve-2026-20316-1.yml) | Cisco Secure Firewall FMC Hardcoded Password (Ransomware) | [CVE-2026-20316](https://hermes-codex.vercel.app/cve/2026/cve-2026-20316/) |
-| `KQL` | [`cve-2026-20316-1.kql`](./kql/cve-2026-20316-1.kql) | Cisco Secure Firewall FMC Hardcoded Password (Ransomware) | [CVE-2026-20316](https://hermes-codex.vercel.app/cve/2026/cve-2026-20316/) |
-| `YARA` | [`cve-2026-20316-1.yar`](./yara/cve-2026-20316-1.yar) | Cisco Secure Firewall FMC Hardcoded Password (Ransomware) | [CVE-2026-20316](https://hermes-codex.vercel.app/cve/2026/cve-2026-20316/) |
-| `DFIR` | [`cve-2026-20316-1.sh`](./dfir-scripts/cve-2026-20316-1.sh) | Cisco Secure Firewall FMC Hardcoded Password (Ransomware) | [CVE-2026-20316](https://hermes-codex.vercel.app/cve/2026/cve-2026-20316/) |
-| `SIGMA` | [`cve-2024-1708-1.yml`](./sigma/cve-2024-1708-1.yml) | ConnectWise ScreenConnect Path Traversal RCE (Ransomware) | [CVE-2024-1708](https://hermes-codex.vercel.app/cve/2024/cve-2024-1708/) |
-| `KQL` | [`cve-2024-1708-1.kql`](./kql/cve-2024-1708-1.kql) | ConnectWise ScreenConnect Path Traversal RCE (Ransomware) | [CVE-2024-1708](https://hermes-codex.vercel.app/cve/2024/cve-2024-1708/) |
-| `YARA` | [`cve-2024-1708-1.yar`](./yara/cve-2024-1708-1.yar) | ConnectWise ScreenConnect Path Traversal RCE (Ransomware) | [CVE-2024-1708](https://hermes-codex.vercel.app/cve/2024/cve-2024-1708/) |
-| `DFIR` | [`cve-2024-1708-1.sh`](./dfir-scripts/cve-2024-1708-1.sh) | ConnectWise ScreenConnect Path Traversal RCE (Ransomware) | [CVE-2024-1708](https://hermes-codex.vercel.app/cve/2024/cve-2024-1708/) |
-| `SIGMA` | [`cve-2024-27199-1.yml`](./sigma/cve-2024-27199-1.yml) | JetBrains TeamCity Path Traversal Auth Bypass (Ransomware) | [CVE-2024-27199](https://hermes-codex.vercel.app/cve/2024/cve-2024-27199/) |
-| `KQL` | [`cve-2024-27199-1.kql`](./kql/cve-2024-27199-1.kql) | JetBrains TeamCity Path Traversal Auth Bypass (Ransomware) | [CVE-2024-27199](https://hermes-codex.vercel.app/cve/2024/cve-2024-27199/) |
-| `SIGMA` | [`cve-2024-57726-1.yml`](./sigma/cve-2024-57726-1.yml) | SimpleHelp RMM API Key Privilege Escalation (Ransomware) | [CVE-2024-57726](https://hermes-codex.vercel.app/cve/2024/cve-2024-57726/) |
-| `KQL` | [`cve-2024-57726-1.kql`](./kql/cve-2024-57726-1.kql) | SimpleHelp RMM API Key Privilege Escalation (Ransomware) | [CVE-2024-57726](https://hermes-codex.vercel.app/cve/2024/cve-2024-57726/) |
-| `SIGMA` | [`cve-2025-26399-1.yml`](./sigma/cve-2025-26399-1.yml) | SolarWinds Web Help Desk AjaxProxy Deserialization (Ransomware) | [CVE-2025-26399](https://hermes-codex.vercel.app/cve/2025/cve-2025-26399/) |
-| `SIGMA` | [`cve-2026-48027-1.yml`](./sigma/cve-2026-48027-1.yml) | Nx Console IDE Supply-Chain Credential Stealer (Ransomware) | [CVE-2026-48027](https://hermes-codex.vercel.app/cve/2026/cve-2026-48027/) |
 | `SIGMA` | [`cve-2026-131524-1.yml`](./sigma/cve-2026-131524-1.yml) | Cisco ASA / FTD VPN Web Server Heap Overflow & Crash Exploitation Indica | [CVE-2026-131524](https://hermes-codex.vercel.app/cve/2026/cve-2026-131524/) |
 | `SIGMA` | [`cve-2026-120017-1.yml`](./sigma/cve-2026-120017-1.yml) | SAP NetWeaver AS ABAP SAML 2.0 Forged Assertion Exploitation (CVE-2026-1 | [CVE-2026-120017](https://hermes-codex.vercel.app/cve/2026/cve-2026-120017/) |
 | `SIGMA` | [`cve-2026-142383-1.yml`](./sigma/cve-2026-142383-1.yml) | Fortinet FortiWeb Management GUI Path Traversal & Rogue Admin Creation ( | [CVE-2026-142383](https://hermes-codex.vercel.app/cve/2026/cve-2026-142383/) |
@@ -170,7 +132,7 @@ Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.
 | `YARA` | [`yara-malware-webshell-hunting-pack-2026-2.yar`](./yara/yara-malware-webshell-hunting-pack-2026-2.yar) | YARA Rule: Hermes_Webshell_ASPX_ProcessExec | [2026 YARA Hunting Pack](https://hermes-codex.vercel.app/forensics/detection-engineering/yara-malware-webshell-hunting-pack-2026/) |
 | `YARA` | [`cve-2026-101861-3.yar`](./yara/cve-2026-101861-3.yar) | YARA Rule: Langflow_CVE_2026_101861_Exploit_Pattern | [CVE-2026-101861](https://hermes-codex.vercel.app/cve/2026/cve-2026-101861/) |
 | `YARA` | [`cve-2026-102764-2.yar`](./yara/cve-2026-102764-2.yar) | YARA Rule: APT_ArmoryCastle_BeyondTrust_Artifacts_CVE_2026_102764 | [CVE-2026-102764](https://hermes-codex.vercel.app/cve/2026/cve-2026-102764/) |
-| `YARA` | [`cve-2026-108587-2.yar`](./yara/cve-2026-108587-2.yar) | YARA Rule: Hermes_WP_10Web_Booster_Exploit_Artifact_CVE_2026_108587 | [CVE-2026-108587](https://hermes-codex.vercel.app/cve/2026/cve-2026-108587/) |
+| `YARA` | [`cve-2026-10520-3.yar`](./yara/cve-2026-10520-3.yar) | YARA Rule: Hermes_CVE_2026_10520_Indicators | [CVE-2026-10520](https://hermes-codex.vercel.app/cve/2026/cve-2026-10520/) |
 | `DFIR` | [`cve-2026-131524-4.sh`](./dfir-scripts/cve-2026-131524-4.sh) | Offline Cisco ASA/FTD syslog & config triage for CVE-2026-131524 exposur | [CVE-2026-131524](https://hermes-codex.vercel.app/cve/2026/cve-2026-131524/) |
 | `DFIR` | [`cve-2026-120017-4.sh`](./dfir-scripts/cve-2026-120017-4.sh) | Offline SAP Web Dispatcher / ICM HTTP access log triage for CVE-2026-120 | [CVE-2026-120017](https://hermes-codex.vercel.app/cve/2026/cve-2026-120017/) |
 | `DFIR` | [`cve-2026-142383-4.sh`](./dfir-scripts/cve-2026-142383-4.sh) | Offline FortiWeb syslog & configuration export triage for CVE-2026-14238 | [CVE-2026-142383](https://hermes-codex.vercel.app/cve/2026/cve-2026-142383/) |
@@ -219,9 +181,9 @@ yara -r yara/ /path/to/mounted/forensic-image/
 
 ---
 
-## 🚀 Want All 1358 Rules (992 Detections + 365 DFIR Scripts) or Automated Daily Stack Alerts?
+## 🚀 Want All 2061 Rules (1513 Detections + 547 DFIR Scripts) or Automated Daily Stack Alerts?
 
-- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/)** — instant ZIP download with **992 detection rules** (597 Sigma, 321 KQL, 74 YARA) + **365 post-mortem DFIR scripts**, ready for Git/SIEM.
+- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/)** — instant ZIP download with **1513 detection rules** (772 Sigma, 495 KQL, 246 YARA) + **547 post-mortem DFIR scripts**, ready for Git/SIEM.
 - **🔔 [Stack Watch Pro (29 €/mo or 249 €/yr)](https://hermes-codex.vercel.app/pricing/)** — automated daily **Slack / Microsoft Teams / Discord / Webhook** alerts strictly filtered to your stack (up to 50 products) + authenticated JSON & STIX 2.1 API key.
 - **🤖 [AI & MCP Security Hardening Kit (49 € one-time)](https://hermes-codex.vercel.app/pricing/)** — 69 curated files (55 AI/MCP security studies, 8 Agentic Attack Patterns, HASS v1.0 & EU AI Act Art. 15 specs).
 
