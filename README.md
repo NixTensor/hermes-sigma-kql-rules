@@ -174,9 +174,12 @@ sigma convert -t lucene sigma/
 yara -r yara/ /path/to/mounted/forensic-image/
 ```
 
-### 3. Check if your software stack is affected (100% in-browser, zero upload)
-- **[Free Zero-Upload SBOM Analyzer (CycloneDX / SPDX)](https://hermes-codex.vercel.app/products/sbom-analyzer/)** — correlate your dependencies against CISA KEV & EPSS without ever uploading your SBOM.
-- **[Free AI Agent & MCP Security Assessment (HASS v1.0)](https://hermes-codex.vercel.app/assessment/)** — evaluate prompt injection, RAG poisoning, and MCP tool-abuse blast radius.
+### 3. Free Zero-Upload Companion Security Workbenches (100% In-Browser)
+- **[External Domain & Cyber-Insurance Grader (A+ to F)](https://hermes-codex.vercel.app/tools/domain-grader/)** — passive SPF/DMARC, HSTS/CSP, DNSSEC, security.txt & crt.sh audit with copy-paste fixes.
+- **[Instant KEV Log Hunter](https://hermes-codex.vercel.app/tools/kev-log-hunter/)** — drop Nginx, IIS, FortiGate, PAN-OS, or AWS/GCP JSON logs locally to detect CISA KEV exploits and generate iptables/WAF rules.
+- **[EU CRA Art. 14 & OpenVEX / CSAF 2.0 Studio](https://hermes-codex.vercel.app/tools/cra-vex-studio/)** — 24h/72h/14d ENISA SRP reporting assistant & valid OpenVEX/CSAF 2.0 JSON generator.
+- **[Zero-Upload SBOM & Manifest KEV Checker](https://hermes-codex.vercel.app/tools/manifest-checker/)** — paste package.json, requirements.txt, Dockerfile, or CycloneDX/SPDX SBOMs locally.
+- **[Trust Center Builder & Extension Auditor](https://hermes-codex.vercel.app/tools/trust-center-builder/)** — export a standalone Trust Center HTML page or audit Chrome/Edge Shadow AI extensions.
 
 ---
 
