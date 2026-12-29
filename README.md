@@ -8,7 +8,7 @@
 
 **120 curated, production-ready Sigma, KQL (Microsoft Sentinel / Defender XDR), YARA, and Linux/Cloud DFIR rules** covering actively exploited **2026 CISA KEV** campaigns — including **Cisco ASA/FTD (`CVE-2026-131524`, CVSS 10.0)**, **SAP NetWeaver SAML (`CVE-2026-120017`, CVSS 10.0)**, **Fortinet FortiWeb (`CVE-2026-142383`)**, **Veeam VSPC RCE Chain (`CVE-2026-58073` / `CVE-2026-58072`)**, **F5 BIG-IP (`CVE-2026-41225`)**, **SharePoint Ransomware RCE (`CVE-2026-45659`)**, **IBM Langflow AI RCE (`CVE-2026-9198`)**, **Cisco FMC (`CVE-2026-20131`)**, **NemesIIS (`CVE-2026-142748`)**, and **ARTEX Agentic Offensive Framework**.
 
-Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1807 bilingual CVE dossiers**, **357 tracked software products**, **276 CISA KEV entries**, **3015 detection rules** + **554 DFIR scripts**).
+Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1847 bilingual CVE dossiers**, **357 tracked software products**, **276 CISA KEV entries**, **3015 detection rules** + **554 DFIR scripts**).
 
 ---
 
