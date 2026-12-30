@@ -8,7 +8,7 @@
 
 **120 curated, production-ready Sigma, KQL (Microsoft Sentinel / Defender XDR), YARA, and Linux/Cloud DFIR rules** covering actively exploited **2026 CISA KEV** campaigns — including **Cisco ASA/FTD (`CVE-2026-131524`, CVSS 10.0)**, **SAP NetWeaver SAML (`CVE-2026-120017`, CVSS 10.0)**, **Fortinet FortiWeb (`CVE-2026-142383`)**, **Veeam VSPC RCE Chain (`CVE-2026-58073` / `CVE-2026-58072`)**, **F5 BIG-IP (`CVE-2026-41225`)**, **SharePoint Ransomware RCE (`CVE-2026-45659`)**, **IBM Langflow AI RCE (`CVE-2026-9198`)**, **Cisco FMC (`CVE-2026-20131`)**, **NemesIIS (`CVE-2026-142748`)**, and **ARTEX Agentic Offensive Framework**.
 
-Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1896 bilingual CVE dossiers**, **357 tracked software products**, **276 CISA KEV entries**, **3015 detection rules** + **554 DFIR scripts**).
+Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1896 bilingual CVE dossiers**, **357 tracked software products**, **276 CISA KEV entries**, **3203 detection rules** + **560 DFIR scripts**).
 
 ---
 
@@ -16,11 +16,11 @@ Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.
 
 | Folder | Free Public Repository | Full Hermes SOC & DFIR Bundle |
 | --- | :---: | :---: |
-| [`sigma/`](./sigma) | **40 rules** | **1523 Sigma rules** |
-| [`kql/`](./kql) | **30 queries** | **1246 KQL queries** |
+| [`sigma/`](./sigma) | **40 rules** | **1617 Sigma rules** |
+| [`kql/`](./kql) | **30 queries** | **1340 KQL queries** |
 | [`yara/`](./yara) | **25 rules** | **246 YARA rules** |
-| [`dfir-scripts/`](./dfir-scripts) | **25 scripts** | **554 DFIR triage scripts** |
-| **Total** | **120 curated files (Free)** | **[3570 files — Instant ZIP Download (39 €)](https://hermes-codex.vercel.app/pricing/)** |
+| [`dfir-scripts/`](./dfir-scripts) | **25 scripts** | **560 DFIR triage scripts** |
+| **Total** | **120 curated files (Free)** | **[3764 files — Private GitHub Repo Access (39 €)](https://hermes-codex.vercel.app/pricing/)** |
 
 ---
 
@@ -174,18 +174,19 @@ sigma convert -t lucene sigma/
 yara -r yara/ /path/to/mounted/forensic-image/
 ```
 
-### 3. Free Zero-Upload Companion Security Workbenches (100% In-Browser)
-- **[External Domain & Cyber-Insurance Grader (A+ to F)](https://hermes-codex.vercel.app/tools/domain-grader/)** — passive SPF/DMARC, HSTS/CSP, DNSSEC, security.txt & crt.sh audit with copy-paste fixes.
-- **[Instant KEV Log Hunter](https://hermes-codex.vercel.app/tools/kev-log-hunter/)** — drop Nginx, IIS, FortiGate, PAN-OS, or AWS/GCP JSON logs locally to detect CISA KEV exploits and generate iptables/WAF rules.
-- **[EU CRA Art. 14 & OpenVEX / CSAF 2.0 Studio](https://hermes-codex.vercel.app/tools/cra-vex-studio/)** — 24h/72h/14d ENISA SRP reporting assistant & valid OpenVEX/CSAF 2.0 JSON generator.
-- **[Zero-Upload SBOM & Manifest KEV Checker](https://hermes-codex.vercel.app/tools/manifest-checker/)** — paste package.json, requirements.txt, Dockerfile, or CycloneDX/SPDX SBOMs locally.
-- **[Trust Center Builder & Extension Auditor](https://hermes-codex.vercel.app/tools/trust-center-builder/)** — export a standalone Trust Center HTML page or audit Chrome/Edge Shadow AI extensions.
+### 3. Free Zero-Upload Companion Security Workbenches & Live JSON Feeds
+- **[Pre-KEV Radar & Global KEV Divergence (US × EU × Singapore)](https://hermes-codex.vercel.app/tools/pre-kev-radar/)** — leading exploitation watchlist BEFORE CISA KEV + auditable Track Record Ledger (JSON: [`/api/pre-kev/latest.json`](https://hermes-codex.vercel.app/api/pre-kev/latest.json), [`/api/global-kev-divergence/latest.json`](https://hermes-codex.vercel.app/api/global-kev-divergence/latest.json)).
+- **[Threat Signal Lab: Fake PoC Detector & Silent Patch Radar](https://hermes-codex.vercel.app/tools/threat-signals/)** — flags infostealer traps in public 2026 GitHub PoCs, extracts surgical WAF/Sigma/KQL rules, and tracks pre-CVE silent fixes (JSON: [`/api/poc-audit/latest.json`](https://hermes-codex.vercel.app/api/poc-audit/latest.json), [`/api/silent-patches/latest.json`](https://hermes-codex.vercel.app/api/silent-patches/latest.json)).
+- **[MCP Trust Registry (Supply-Chain Grade A–F)](https://hermes-codex.vercel.app/tools/mcp-trust-registry/)** — live npm/PyPI/OSV.dev trust scores & source-code deep audits for flagship MCP servers (JSON: [`/api/mcp-trust/latest.json`](https://hermes-codex.vercel.app/api/mcp-trust/latest.json)).
+- **[Vendor Patch Reality & Exploitation Speed Index](https://hermes-codex.vercel.app/tools/vendor-patch-index/)** — actuarial benchmark of 57 vendors across 1,874+ CISA KEVs (JSON: [`/api/vendor-index/latest.json`](https://hermes-codex.vercel.app/api/vendor-index/latest.json)).
+- **[Multi-CVE Kill-Chain Predictor & 30-Day Wave Forecast](https://hermes-codex.vercel.app/tools/cve-chaining/)** — 24 multi-CVE exploitation chains with Cut-Set patch priorities (JSON: [`/api/chaining/latest.json`](https://hermes-codex.vercel.app/api/chaining/latest.json)).
+- **[External Domain Grader](https://hermes-codex.vercel.app/tools/domain-grader/)** · **[Instant KEV Log Hunter](https://hermes-codex.vercel.app/tools/kev-log-hunter/)** · **[EU CRA Art. 14 & OpenVEX Studio](https://hermes-codex.vercel.app/tools/cra-vex-studio/)** · **[Zero-Upload SBOM Scanner](https://hermes-codex.vercel.app/products/sbom-analyzer/)**.
 
 ---
 
-## 🚀 Want All 3570 Rules (3015 Detections + 554 DFIR Scripts) or Automated Daily Stack Alerts?
+## 🚀 Want All 3764 Rules (3203 Detections + 560 DFIR Scripts) or Automated Daily Stack Alerts?
 
-- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/)** — instant ZIP download with **3015 detection rules** (1523 Sigma, 1246 KQL, 246 YARA) + **554 post-mortem DFIR scripts**, ready for Git/SIEM.
+- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/)** — instant private GitHub repository access (`git clone` / `git pull`) with **3203 detection rules** (1617 Sigma, 1340 KQL, 246 YARA) + **560 post-mortem DFIR scripts**.
 - **🔔 [Stack Watch Pro (29 €/mo or 249 €/yr)](https://hermes-codex.vercel.app/pricing/)** — automated daily **Slack / Microsoft Teams / Discord / Webhook** alerts strictly filtered to your stack (up to 50 products) + authenticated JSON & STIX 2.1 API key.
 - **🤖 [AI & MCP Security Hardening Kit (49 € one-time)](https://hermes-codex.vercel.app/pricing/)** — 69 curated files (55 AI/MCP security studies, 8 Agentic Attack Patterns, HASS v1.0 & EU AI Act Art. 15 specs).
 
