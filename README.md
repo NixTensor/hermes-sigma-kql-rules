@@ -8,7 +8,7 @@
 
 **120 curated, production-ready Sigma, KQL (Microsoft Sentinel / Defender XDR), YARA, and Linux/Cloud DFIR rules** covering actively exploited **2026 CISA KEV** campaigns — including **Cisco ASA/FTD (`CVE-2026-131524`, CVSS 10.0)**, **SAP NetWeaver SAML (`CVE-2026-120017`, CVSS 10.0)**, **Fortinet FortiWeb (`CVE-2026-142383`)**, **Veeam VSPC RCE Chain (`CVE-2026-58073` / `CVE-2026-58072`)**, **F5 BIG-IP (`CVE-2026-41225`)**, **SharePoint Ransomware RCE (`CVE-2026-45659`)**, **IBM Langflow AI RCE (`CVE-2026-9198`)**, **Cisco FMC (`CVE-2026-20131`)**, **NemesIIS (`CVE-2026-142748`)**, and **ARTEX Agentic Offensive Framework**.
 
-Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1896 bilingual CVE dossiers**, **357 tracked software products**, **276 CISA KEV entries**, **3203 detection rules** + **560 DFIR scripts**).
+Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**1896 bilingual CVE dossiers**, **357 tracked software products**, **276 CISA KEV entries**, **3545 detection rules** + **674 DFIR scripts**).
 
 ---
 
@@ -16,11 +16,11 @@ Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.
 
 | Folder | Free Public Repository | Full Hermes SOC & DFIR Bundle |
 | --- | :---: | :---: |
-| [`sigma/`](./sigma) | **40 rules** | **1617 Sigma rules** |
-| [`kql/`](./kql) | **30 queries** | **1340 KQL queries** |
-| [`yara/`](./yara) | **25 rules** | **246 YARA rules** |
-| [`dfir-scripts/`](./dfir-scripts) | **25 scripts** | **560 DFIR triage scripts** |
-| **Total** | **120 curated files (Free)** | **[3764 files — Private GitHub Repo Access (39 €)](https://hermes-codex.vercel.app/pricing/)** |
+| [`sigma/`](./sigma) | **40 rules** | **1731 Sigma rules** |
+| [`kql/`](./kql) | **30 queries** | **1454 KQL queries** |
+| [`yara/`](./yara) | **25 rules** | **360 YARA rules** |
+| [`dfir-scripts/`](./dfir-scripts) | **25 scripts** | **674 DFIR triage scripts** |
+| **Total** | **120 curated files (Free)** | **[4220 files — Private GitHub Repo Access (39 €)](https://hermes-codex.vercel.app/pricing/)** |
 
 ---
 
@@ -130,8 +130,8 @@ Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.
 | `YARA` | [`yara-malware-webshell-hunting-pack-2026-19.yar`](./yara/yara-malware-webshell-hunting-pack-2026-19.yar) | YARA Rule: Hermes_Django_Debug_Enabled_With_Secrets | [2026 YARA Hunting Pack](https://hermes-codex.vercel.app/forensics/detection-engineering/yara-malware-webshell-hunting-pack-2026/) |
 | `YARA` | [`yara-malware-webshell-hunting-pack-2026-2.yar`](./yara/yara-malware-webshell-hunting-pack-2026-2.yar) | YARA Rule: Hermes_Webshell_ASPX_ProcessExec | [2026 YARA Hunting Pack](https://hermes-codex.vercel.app/forensics/detection-engineering/yara-malware-webshell-hunting-pack-2026/) |
 | `YARA` | [`cve-2026-101861-3.yar`](./yara/cve-2026-101861-3.yar) | YARA Rule: Langflow_CVE_2026_101861_Exploit_Pattern | [CVE-2026-101861](https://hermes-codex.vercel.app/cve/2026/cve-2026-101861/) |
+| `YARA` | [`cve-2026-102288-3.yar`](./yara/cve-2026-102288-3.yar) | YARA Rule: Hermes_cve_2026_102288_Exploit_Artifact | [CVE-2026-102288](https://hermes-codex.vercel.app/cve/2026/cve-2026-102288/) |
 | `YARA` | [`cve-2026-102764-2.yar`](./yara/cve-2026-102764-2.yar) | YARA Rule: APT_ArmoryCastle_BeyondTrust_Artifacts_CVE_2026_102764 | [CVE-2026-102764](https://hermes-codex.vercel.app/cve/2026/cve-2026-102764/) |
-| `YARA` | [`cve-2026-10520-3.yar`](./yara/cve-2026-10520-3.yar) | YARA Rule: Hermes_CVE_2026_10520_Indicators | [CVE-2026-10520](https://hermes-codex.vercel.app/cve/2026/cve-2026-10520/) |
 | `DFIR` | [`cve-2026-131524-4.sh`](./dfir-scripts/cve-2026-131524-4.sh) | Offline Cisco ASA/FTD syslog & config triage for CVE-2026-131524 exposur | [CVE-2026-131524](https://hermes-codex.vercel.app/cve/2026/cve-2026-131524/) |
 | `DFIR` | [`cve-2026-120017-4.sh`](./dfir-scripts/cve-2026-120017-4.sh) | Offline SAP Web Dispatcher / ICM HTTP access log triage for CVE-2026-120 | [CVE-2026-120017](https://hermes-codex.vercel.app/cve/2026/cve-2026-120017/) |
 | `DFIR` | [`cve-2026-142383-4.sh`](./dfir-scripts/cve-2026-142383-4.sh) | Offline FortiWeb syslog & configuration export triage for CVE-2026-14238 | [CVE-2026-142383](https://hermes-codex.vercel.app/cve/2026/cve-2026-142383/) |
@@ -184,9 +184,9 @@ yara -r yara/ /path/to/mounted/forensic-image/
 
 ---
 
-## 🚀 Want All 3764 Rules (3203 Detections + 560 DFIR Scripts) or Automated Daily Stack Alerts?
+## 🚀 Want All 4220 Rules (3545 Detections + 674 DFIR Scripts) or Automated Daily Stack Alerts?
 
-- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/)** — instant private GitHub repository access (`git clone` / `git pull`) with **3203 detection rules** (1617 Sigma, 1340 KQL, 246 YARA) + **560 post-mortem DFIR scripts**.
+- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/)** — instant private GitHub repository access (`git clone` / `git pull`) with **3545 detection rules** (1731 Sigma, 1454 KQL, 360 YARA) + **674 post-mortem DFIR scripts**.
 - **🔔 [Stack Watch Pro (29 €/mo or 249 €/yr)](https://hermes-codex.vercel.app/pricing/)** — automated daily **Slack / Microsoft Teams / Discord / Webhook** alerts strictly filtered to your stack (up to 50 products) + authenticated JSON & STIX 2.1 API key.
 - **🤖 [AI & MCP Security Hardening Kit (49 € one-time)](https://hermes-codex.vercel.app/pricing/)** — 69 curated files (55 AI/MCP security studies, 8 Agentic Attack Patterns, HASS v1.0 & EU AI Act Art. 15 specs).
 
