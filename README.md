@@ -3,12 +3,12 @@
 [![Hermes CISA KEV 2026](https://hermes-codex.vercel.app/api/badge?metric=kev2026)](https://hermes-codex.vercel.app/cve/)
 [![Hermes SOC Rules](https://hermes-codex.vercel.app/api/badge?metric=rules)](https://hermes-codex.vercel.app/pricing/)
 [![Hermes KEV Gate](https://hermes-codex.vercel.app/api/badge?metric=gate)](https://hermes-codex.vercel.app/tools/ci-cd-kev-gate/)
-[![Updated Weekly](https://img.shields.io/badge/Updated-2026--12--30-0ea5e9?style=flat-square)](https://hermes-codex.vercel.app/what-changed/)
+[![Updated Weekly](https://img.shields.io/badge/Updated-2026--12--31-0ea5e9?style=flat-square)](https://hermes-codex.vercel.app/what-changed/)
 [![License](https://img.shields.io/badge/License-Apache--2.0-slate?style=flat-square)](./LICENSE)
 
 **120 curated, production-ready Sigma, KQL (Microsoft Sentinel / Defender XDR), YARA, and Linux/Cloud DFIR rules** covering actively exploited **2026 CISA KEV** campaigns — including **Cisco ASA/FTD (`CVE-2026-131524`, CVSS 10.0)**, **SAP NetWeaver SAML (`CVE-2026-120017`, CVSS 10.0)**, **Fortinet FortiWeb (`CVE-2026-142383`)**, **Veeam VSPC RCE Chain (`CVE-2026-58073` / `CVE-2026-58072`)**, **F5 BIG-IP (`CVE-2026-41225`)**, **SharePoint Ransomware RCE (`CVE-2026-45659`)**, **IBM Langflow AI RCE (`CVE-2026-9198`)**, **Cisco FMC (`CVE-2026-20131`)**, **NemesIIS (`CVE-2026-142748`)**, and **ARTEX Agentic Offensive Framework**.
 
-Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**2,014 bilingual CVE dossiers**, **357 tracked software products**, **100% of all 390 2026 CISA KEVs / 1,874 official**, **3,545 detection rules** + **674 DFIR scripts**).
+Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**2,022 bilingual CVE dossiers**, **358 tracked software products**, **100% of all 398 2026 CISA KEVs / 1,882 official**, **3,545 detection rules** + **674 DFIR scripts**).
 
 ---
 
