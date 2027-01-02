@@ -3,12 +3,12 @@
 [![Hermes CISA KEV 2026](https://hermes-codex.vercel.app/api/badge?metric=kev2026)](https://hermes-codex.vercel.app/cve/)
 [![Hermes SOC Rules](https://hermes-codex.vercel.app/api/badge?metric=rules)](https://hermes-codex.vercel.app/pricing/)
 [![Hermes KEV Gate](https://hermes-codex.vercel.app/api/badge?metric=gate)](https://hermes-codex.vercel.app/tools/ci-cd-kev-gate/)
-[![Updated Weekly](https://img.shields.io/badge/Updated-2027--01--01-0ea5e9?style=flat-square)](https://hermes-codex.vercel.app/what-changed/)
+[![Updated Weekly](https://img.shields.io/badge/Updated-2027--01--02-0ea5e9?style=flat-square)](https://hermes-codex.vercel.app/what-changed/)
 [![License](https://img.shields.io/badge/License-Apache--2.0-slate?style=flat-square)](./LICENSE)
 
 **120 curated, production-ready Sigma, KQL (Microsoft Sentinel / Defender XDR), YARA, and Linux/Cloud DFIR rules** covering actively exploited **2026 CISA KEV** campaigns — including **Cisco ASA/FTD (`CVE-2026-131524`, CVSS 10.0)**, **SAP NetWeaver SAML (`CVE-2026-120017`, CVSS 10.0)**, **Fortinet FortiWeb (`CVE-2026-142383`)**, **Veeam VSPC RCE Chain (`CVE-2026-58073` / `CVE-2026-58072`)**, **F5 BIG-IP (`CVE-2026-41225`)**, **SharePoint Ransomware RCE (`CVE-2026-45659`)**, **IBM Langflow AI RCE (`CVE-2026-9198`)**, **Cisco FMC (`CVE-2026-20131`)**, **NemesIIS (`CVE-2026-142748`)**, and **ARTEX Agentic Offensive Framework**.
 
-Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**2,025 bilingual CVE dossiers**, **358 tracked software products**, **100% of all 398 2026 CISA KEVs / 1,882 official**, **3,565 detection rules** + **678 DFIR scripts**).
+Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.vercel.app/)** (**2,028 bilingual CVE dossiers**, **361 tracked software products**, **100% of all 399 2026 CISA KEVs / 1,883 official**, **3,571 detection rules** + **680 DFIR scripts**).
 
 ---
 
@@ -16,11 +16,11 @@ Maintained and automatically refreshed by **[Hermes Codex](https://hermes-codex.
 
 | Folder | Free Public Repository | Full Hermes SOC & DFIR Bundle |
 | --- | :---: | :---: |
-| [`sigma/`](./sigma) | **40 rules** | **1741 Sigma rules** |
-| [`kql/`](./kql) | **30 queries** | **1464 KQL queries** |
+| [`sigma/`](./sigma) | **40 rules** | **1744 Sigma rules** |
+| [`kql/`](./kql) | **30 queries** | **1467 KQL queries** |
 | [`yara/`](./yara) | **25 rules** | **360 YARA rules** |
-| [`dfir-scripts/`](./dfir-scripts) | **25 scripts** | **678 DFIR triage scripts** |
-| **Total** | **120 curated files (Free)** | **[4244 files — Private GitHub Repo Access (39 €)](https://hermes-codex.vercel.app/pricing/)** |
+| [`dfir-scripts/`](./dfir-scripts) | **25 scripts** | **680 DFIR triage scripts** |
+| **Total** | **120 curated files (Free)** | **[4252 files — Private GitHub Repo Access (39 €)](https://hermes-codex.vercel.app/pricing/)** |
 
 ---
 
@@ -184,9 +184,9 @@ yara -r yara/ /path/to/mounted/forensic-image/
 
 ---
 
-## 🚀 Want All 4244 Rules (3565 Detections + 678 DFIR Scripts) or Automated Daily Stack Alerts?
+## 🚀 Want All 4252 Rules (3571 Detections + 680 DFIR Scripts) or Automated Daily Stack Alerts?
 
-- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/#digital-kits)** — instant private GitHub repository access (`git clone` / `git pull`) with **3565 detection rules** (1741 Sigma, 1464 KQL, 360 YARA) + **678 post-mortem DFIR scripts**.
+- **📦 [Full SOC & DFIR Detection Bundle (39 € one-time)](https://hermes-codex.vercel.app/pricing/#digital-kits)** — instant private GitHub repository access (`git clone` / `git pull`) with **3571 detection rules** (1744 Sigma, 1467 KQL, 360 YARA) + **680 post-mortem DFIR scripts**.
 - **🧠 [Agentic CISO & SOC AI Skill Pack (49 € one-time)](https://hermes-codex.vercel.app/pricing/#digital-kits)** — 12 auditor-grade `SKILL.md` modules + 7 offline RAG datasets + MCP & air-gapped Ollama setups + 10 anti-hallucination evals for Claude Code, Cursor, Antigravity & Copilot (**[try 2 skills free on GitHub → NixTensor/hermes-ciso-agent-skills](https://github.com/NixTensor/hermes-ciso-agent-skills)**).
 - **🤖 [AI & MCP Security Hardening Kit (49 € one-time)](https://hermes-codex.vercel.app/pricing/#digital-kits)** — 76 curated files (Docker sandbox `.sh`, PostgreSQL least-privilege `.sql`, secret deny-list, MCP Deep Audits, 8 AAP kill chains & 55+ AI studies).
 - **★ [All-Access CISO, SOC & GRC Bundle — All 5 Kits (199 € one-time, save 37%)](https://hermes-codex.vercel.app/pricing/#all-access-bundle)** — Private GitHub Pro Repo + all 4 ZIP kits (AI/MCP, GRC/NIS 2, Cyber Crisis TTX & Agentic CISO Skills) on 1 single B2B invoice.
